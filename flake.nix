@@ -12,7 +12,7 @@
       packages = forAllSystems (pkgs: rec {
         bash-armor = pkgs.stdenv.mkDerivation {
           pname = "bash-armor";
-          version = "0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
+          version = "1.0.0-unstable-${self.shortRev or self.dirtyShortRev or "dirty"}";
           src = ./.;
           dontBuild = true;
           installPhase = ''
