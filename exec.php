@@ -5,7 +5,7 @@ if (
     !file_exists('.bin/header.php')
 ) {
     echo "\nSome Files Missing, Please Download The Tool Again\nYou Can Download it With This Command:\n";
-    echo "git clone https://github.com/serainox420/Blind-Bash-v2\n\n";
+    echo "git clone https://github.com/sernik77/Blind-Bash-v2\n\n";
     exit(0);
 } else {
     require('.bin/obfuscate.php');
